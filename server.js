@@ -5,7 +5,15 @@ const connectDB = require('./config/db');
 dotenv.config();
 connectDB();
 const app = express();
-app.use(cors({ origin: ['https://lpu-foodhub.vercel.app', 'http://localhost:5173', 'http://localhost:3000'], credentials: true }));
+app.use(cors({
+  origin: [
+    'https://lpu-foodhub.vercel.app',
+    'https://partner-page-by-sarthak-harmeet.vercel.app',
+    'http://localhost:5173',
+    'http://localhost:3000'
+  ],
+  credentials: true
+}));
 app.use(express.json());
 app.use('/api/auth', require('./routes/authRoutes'));
 app.use('/api/payments', require('./routes/paymentRoutes'));
