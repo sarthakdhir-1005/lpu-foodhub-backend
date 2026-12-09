@@ -20,6 +20,7 @@ app.use('/api/payments', require('./routes/paymentRoutes'));
 app.use('/api/orders', require('./routes/orderRoutes'));
 app.use('/api/menu', require('./routes/menuRoutes'));
 app.use('/api/offers', require('./routes/offerRoutes'));
+app.use('/api/reviews', require('./routes/reviewRoutes'));
 app.get('/', (req, res) => res.send('LPU FoodHub Backend Running'));
 const PORT = process.env.PORT || 5000;
 app.listen(PORT, () => console.log('Server running on ' + PORT));
